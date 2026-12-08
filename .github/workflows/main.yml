@@ -26,10 +26,10 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: fawzeus
-          # The second file uses the dark palette for dark-mode readers.
+          # Warm lime palettes that match fawzeus.github.io in both themes.
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/snake-light.svg?color_snake=#48740D&color_dots=#E7E4D8,#D3DCC1,#B4C78D,#8AA651,#48740D
+            dist/snake-dark.svg?color_snake=#C8F169&color_dots=#12160F,#2A331C,#44552A,#6F8A3A,#C8F169
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
